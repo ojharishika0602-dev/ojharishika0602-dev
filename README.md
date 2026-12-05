@@ -22,4 +22,4 @@ I build backend systems in Python and I'm now focused on **tool-using AI agents*
 - Agent projects coming soon
 
 ## 📫 Contact
-[LinkedIn](www.linkedin.com/in/ojharishika) · ojha.rishika0602@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ojharishika) · ojha.rishika0602@gmail.com
